@@ -1,0 +1,26 @@
+---
+title: "Weather Forecast Report"
+author: "Kwadwo Asare"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+# Weather Forecast Report
+
+## Introduction
+
+The weather forecast for the upcoming week is as follows:
+
+- Monday: *Sunny* with temperatures around **25°C**.
+- Tuesday: *Cloudy* with temperatures around **22°C**.
+- Wednesday: *Rainy* with temperatures around **20°C**.
+
+### Data Analysis
+
+```{r}
+days <- c("Monday", "Tuesday", "Wednesday", "Thursday", "Friday")
+temperatures <- c(25, 22, 20, 23, 24)
+
+barplot(temperatures, names.arg = days, col = "skyblue",
+        main = "Weekly Temperature Forecast",
+        xlab = "Days", ylab = "Temperature (°C)")
